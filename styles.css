@@ -1,14 +1,12 @@
-/*  your css code here. If applicable */
 table {
+  border: 1px solid orange;
   border-collapse: collapse;
-  width: 100%;
 }
 
-th,
-td {
+th, td {
   border: 1px solid orange;
-  padding: 3px 5px;
   text-align: center;
+  padding: 3px 5px;
 }
 
 th {
